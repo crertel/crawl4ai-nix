@@ -3,27 +3,27 @@
     "crawl4ai-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1774363776,
-        "narHash": "sha256-cE5eF5nw9K6coYDE+xm2JKicmoMiAs1Jf7sQfsuAWcA=",
+        "lastModified": 1795167914,
+        "narHash": "sha256-BIh8FuJglv2dD1PPOja59hDwrTY2+8uHvJKZPklnCLU=",
         "owner": "unclecode",
         "repo": "crawl4ai",
-        "rev": "4e4a996878cfa577d24b3a45c91b0e51429b3671",
+        "rev": "7fc14a5a715636cebb0cb1620be55b292f3db910",
         "type": "github"
       },
       "original": {
         "owner": "unclecode",
-        "ref": "v0.8.6",
+        "ref": "v0.9.6",
         "repo": "crawl4ai",
         "type": "github"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1775036866,
-        "narHash": "sha256-ZojAnPuCdy657PbTq5V0Y+AHKhZAIwSIT2cb8UgAz/U=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "6201e203d09599479a3b3450ed24fa81537ebc4e",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
